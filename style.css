@@ -1,0 +1,67 @@
+body{
+    background: url(obmcbg.jpg);
+    position: relative;
+    min-height: 80vh;
+    width: 100%;
+}
+
+.logo-circle {
+    width: 100px;
+    height: 100px;
+}
+
+.hero-image {
+max-width: 100%;
+max-height: 100%;
+object-fit: contain;
+}
+
+.enrollment-text{
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    letter-spacing: 0.5px;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+
+.enrollmentsub-text{
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.title-text{
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+.form-select.custom-input {
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+}
+
+.btn.submit-enrollment-btn {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border: 1px solid #0b5ed7;
+    border-radius: 7px;
+    padding: 0.65rem 1.35rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    font-weight: 400;
+    box-shadow: 0 2px 6px rgba(13, 110, 253, 0.25);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+}
+
+footer {
+    margin-top: 25px;
+    margin-bottom: 0px;
+    text-align: center;
+    font-weight: 400;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    padding: 10px 20px;
+    border-radius: 12px 12px;
+    box-sizing: border-box;
+}

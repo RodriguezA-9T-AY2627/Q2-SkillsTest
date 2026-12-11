@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Enroll Now</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!-- BS5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+    <!--NAVBAR-->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a href="#" class="navbar-brand school">
+            <img src="obmclogo.png" width="60" alt="OBMC Logo" class="logo"/>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                <a class="nav-link" href="#">Enroll Now</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button type="submit" class="btn btn-primary m-1">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    <!--HERO SECTION-->
+<header class="enrollment-text text-white d-flex align-items-center">
+    <div class="container position-relative z-1 py-4">
+        <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-3 gap-md-4">
+            <div class="logo-circle d-flex align-items-center justify-content-center">
+                <img src="obmclogo.png" alt="OBMC Logo" class="hero-image"/>
+            </div>
+            <h1 class="banner-title mb-0 text-center text-sm-start fw-normal">OBMC Student Enrollment Form</h1>
+        </div>
+
+        <p class="enrollmentsub-text text-center mt-3 mb-0">
+            Fill out the form below to enroll for the upcoming school year.
+        </p>
+    </div>
+</header>
+
+    <!--FORM-->
+<div class="title-text container bg-dark text-white rounded p-5 mt-5 bg-opacity-50">
+    <form action="" method="post">
+        <h2>Student Information</h2>
+
+        <div class="row g-3 g-md-4 mt-1">
+            <div class="col-12 col-md-6">
+            <label for="firstName" class="form-label custom-label">First Name</label>
+    s        <input type="text" class="form-control custom-input" id="firstName" name="firstName" placeholder="John" required/>
+            </div>
+
+            <div class="col-12 col-md-6">
+            <label for="lastName" class="form-label custom-label">Last Name</label>
+            <input type="text" class="form-control custom-input" id="lastName" name="lastName" placeholder="Doe" required/>
+            </div>
+        </div>
+
+        <div class="row g-3 g-md-4 mt-1">
+            <div class="col-12 col-md-4">
+            <label for="birthday" class="form-label custom-label">Birthday:</label>
+            <input type="date" class="form-control custom-input" id="birthday" name="birthday" required>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <label for="genders" class="form-label custom-label">Gender:</label>
+                <select name="gender" id="genders" class="form-select custom-input" required>
+                    <option value="" selected disabled>Select gender</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Non-binary</option>
+                    <option>Other</option>
+                    <option>Prefer not to say</option>
+                </select>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <label for="grades" class="form-label custom-label">Grade Level:</label>
+                <select name="grade" id="grades" class="form-select custom-input" required>
+                    <option value="" selected disabled>Select grade level</option>
+                    <option>Casa</option>
+                    <option>Primary</option>
+                    <option>Grade 4</option>
+                    <option>Grade 5</option>
+                    <option>Grade 6</option>
+                    <option>Grade 7</option>
+                    <option>Grade 8</option>
+                    <option>Grade 9</option>
+                    <option>Grade 10</option>
+                    <option>Grade 11</option>
+                    <option>Grade 12</option>
+                </select>
+            </div>
+        </div>
+
+<div class="title-text text-white mt-2 p-0">
+        <h2>Contact Details</h2>
+
+            <div class="mt-3">
+                <div class="mb-3">
+                <label for="form-email" class="form-label custom-label">Email Address:</label>
+                <input type="email" name="emailaddress" id="form-email" class="form-control custom-input" placeholder="student@example.com" required>
+                </div>
+
+                <div class="mb-3">
+                <label for="form-tel" class="form-label custom-label">Contact Number:</label>
+                <input type="tel" name="telephone" id="form-tel" class="form-control custom-input" placeholder="0912-345-6789" required>
+                </div>
+            </div>
+        </div>
+
+        <div class="title-text text-white mt-3 p-0">
+            <h2>Other Information</h2>
+
+            <legend>Mode of Learning</legend>
+
+            <div class="form-check">
+            <input type="radio" name="modeoflearning" id="modeOnline" value="Online" class="form-check-input" required>
+            <label class="form-check-label" for="modeOnline">Online</label>
+            </div>
+
+            <div class="form-check">
+            <input type="radio" name="modeoflearning" id="modeF2F" value="Face to face" class="form-check-input" required>
+            <label class="form-check-label" for="modeF2F">Face to face</label>
+            </div>
+
+            <div class="form-check mt-4">
+                <input type="checkbox" name="confirmInfo" id="confirmInfo" value="confirmed" class="form-check-input" required>
+                <label class="form-check-label" for="confirmInfo">I can confirm that the information provided is true and complete.</label>
+            </div>
+
+            <div class="submit-enrollment-btn mt-4 d-flex">
+                <button type="submit" class="btn btn-primary submit-enrollment-btn align-items-center justify-content-center text-center">Submit Enrollment</button>
+            </div>
+        </div>
+    </form>
+</div>
+</div>
+</div>
+
+    <!--FOOTER-->
+<footer class="container rounded mt-4 py-3 text-center">
+    <p class="mb-0">© 2026 Student Enrollment Page | Alyssandra Rodriguez | 9-Topaz | Q2 Skills Test</p>
+</footer>
+
+</body>
+</html>
